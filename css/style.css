@@ -1,0 +1,106 @@
+ :root {
+     --gap: 14px;
+ }
+
+ body {
+     font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+     margin: 24px;
+ }
+
+ .hint {
+     color: #666;
+     font-size: 13px;
+     margin-top: -8px;
+ }
+
+ .msg {
+     margin: 8px 0 0;
+     font-size: 14px;
+ }
+
+ .msg.error {
+     color: #b00020;
+ }
+
+ .msg.ok {
+     color: #1b5e20;
+ }
+
+ table {
+     width: 100%;
+     border-collapse: collapse;
+     margin-top: 16px;
+ }
+
+ th,
+ td {
+     border: 1px solid #e5e5e5;
+     padding: 10px 12px;
+     text-align: left;
+     vertical-align: top;
+ }
+
+ th {
+     background: #fafafa;
+ }
+
+ td a {
+     word-break: break-all;
+ }
+
+ .container {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     max-width: 600px;
+     height: 100vh;
+     margin: 0 auto;
+     padding: 0 20px;
+ }
+
+ #form {
+     display: flex;
+     flex-direction: column;
+     width: 100%;
+ }
+
+ .sr-only {
+     font-size: 20px;
+ }
+
+ #country::placeholder {
+     font-size: 20px;
+ }
+
+ #country {
+     font-size: 20px;
+     margin: 20px 0;
+     border-radius: 50px;
+     padding: 20px;
+     max-width: 100%;
+ }
+
+ #buttonSub,
+ #resetBtn {
+     font-size: 16px;
+     border: none;
+     border-radius: 50px;
+     align-self: flex-end;
+     width: 200px;
+     padding: 10px 20px;
+     margin-bottom: 20px;
+     cursor: pointer;
+     transition: background-color .3s;
+ }
+
+ #buttonSub:hover,
+ #resetBtn:hover {
+     background-color: grey;
+     transition: background-color .3s;
+ }
+
+ #results {
+     width: 100%;
+     height: 600px;
+
+ }
